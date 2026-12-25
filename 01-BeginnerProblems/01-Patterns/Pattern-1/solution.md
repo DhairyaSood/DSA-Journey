@@ -1,0 +1,1 @@
+it actually was pretty simple, trick thats works the best is dry run the loops in your mind and tweak it if its wrong and then dry run it again, the outer loop always changes the row and the inner loop handles the column wise printing

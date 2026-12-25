@@ -1,0 +1,1 @@
+the solution was easy to come up with after solving the previous 2 problems, the thing to think was that we had to use the inner loop in the print statement because that variable is the one that resets when the row changes

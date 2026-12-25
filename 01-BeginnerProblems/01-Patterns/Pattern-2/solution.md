@@ -1,0 +1,1 @@
+again it was pretty easy, the only thing to see was that this time the inner loop depended on the outer loop as the inner loop's size was dynamic, so we made it dependent on the outer loop, otherwise we would have had to use a third variable which is bad programming
