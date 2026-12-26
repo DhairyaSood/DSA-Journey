@@ -1,0 +1,1 @@
+the problem was pretty basic, the outer loop ran in a descending order because we relied on it in the inner loop to act like a higher limit and we printed using the inner loop's variable as in a row it changes

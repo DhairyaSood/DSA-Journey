@@ -1,0 +1,2 @@
+okay this was sort of similar to the last question, in this we decremented the outer loop's variable so we could use it in the first and last inner loop to not print space in the first row
+the pyramid was simply made using (2*i-1) as the upper limit, i is decreasing so the count decreases by 2 as well in each row change, we could have also used a step count of -2

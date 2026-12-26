@@ -1,0 +1,1 @@
+solution was easy to come up with its the right angled triangle but printing depends on outer loop's variable as it's not changing in a particular row and only changes when the row changes
